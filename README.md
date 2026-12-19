@@ -4,4 +4,4 @@ Personal mechanical keyboard collection tracker.
 
 Live: https://hongsi-brother.github.io/keyboard-collection/
 
-Price column right-aligned. Inventory drag reorder fixed.
+Auto-save via browser. Sort indicators clear on manual reorder.
