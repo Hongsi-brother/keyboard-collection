@@ -2,4 +2,6 @@
 
 Personal mechanical keyboard collection tracker.
 
-Live: https://hongsi-brother.github.io/keyboard-collection/
+Live site: https://hongsi-brother.github.io/keyboard-collection/
+
+Updated with inventory price sorting.
