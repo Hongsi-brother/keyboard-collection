@@ -3,19 +3,27 @@
     {
       "name": "Neo Ergo",
       "layout": "어고",
-      "plates": ["FR4"],
+      "plates": [
+        "FR4"
+      ],
       "plate": "FR4",
       "memo": "",
-      "parts": {"switch": "치즈축"},
+      "parts": {
+        "switch": "치즈축"
+      },
       "state": "owned"
     },
     {
       "name": "TOFU65",
       "layout": "65%",
-      "plates": ["알루미늄"],
+      "plates": [
+        "알루미늄"
+      ],
       "plate": "알루미늄",
       "memo": "",
-      "parts": {"switch": "사신흑"},
+      "parts": {
+        "switch": "사신흑"
+      },
       "state": "owned"
     },
     {
@@ -38,9 +46,22 @@
     }
   ],
   "inventory": {
-    "keycap": ["GMK Black Snail", "GMK 레뮤라", "GMK Nuclear Data", "GMK Classic Beige", "GMK Redacted", "ePBT Origami", "CRP R4"],
-    "artisan": ["Nuclear Rubberhose"],
-    "switch": ["치즈축", "사신흑"]
+    "keycap": [
+      "GMK Black Snail",
+      "GMK 레뮤라",
+      "GMK Nuclear Data",
+      "GMK Classic Beige",
+      "GMK Redacted",
+      "ePBT Origami",
+      "CRP R4"
+    ],
+    "artisan": [
+      "Nuclear Rubberhose"
+    ],
+    "switch": [
+      "치즈축",
+      "사신흑"
+    ]
   },
   "inventoryDetails": {}
 }
