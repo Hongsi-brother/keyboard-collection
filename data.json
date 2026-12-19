@@ -1,0 +1,46 @@
+{
+  "builds": [
+    {
+      "name": "Neo Ergo",
+      "layout": "어고",
+      "plates": ["FR4"],
+      "plate": "FR4",
+      "memo": "",
+      "parts": {"switch": "치즈축"},
+      "state": "owned"
+    },
+    {
+      "name": "TOFU65",
+      "layout": "65%",
+      "plates": ["알루미늄"],
+      "plate": "알루미늄",
+      "memo": "",
+      "parts": {"switch": "사신흑"},
+      "state": "owned"
+    },
+    {
+      "name": "글레어60",
+      "layout": "60%",
+      "plates": [],
+      "plate": "",
+      "memo": "WKL / HHKB 검토",
+      "parts": {},
+      "state": "planned"
+    },
+    {
+      "name": "흑버제인",
+      "layout": "TKL",
+      "plates": [],
+      "plate": "",
+      "memo": "WKL 영입 후보",
+      "parts": {},
+      "state": "planned"
+    }
+  ],
+  "inventory": {
+    "keycap": ["GMK Black Snail", "GMK 레뮤라", "GMK Nuclear Data", "GMK Classic Beige", "GMK Redacted", "ePBT Origami", "CRP R4"],
+    "artisan": ["Nuclear Rubberhose"],
+    "switch": ["치즈축", "사신흑"]
+  },
+  "inventoryDetails": {}
+}
