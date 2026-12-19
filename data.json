@@ -1,1 +1,210 @@
-{"builds":[{"name":"Neo Ergo","layout":"어고","plates":["FR4"],"plate":"FR4","memo":"","parts":{"switch":"HMX 치즈","keycap":"GMK Classic Beige"},"state":"owned","price":210000,"collapsed":false},{"name":"Tofu 65","layout":"65%","plates":["ALU"],"plate":"ALU","memo":"","parts":{"switch":"사신흑","keycap":"GMK Nuclear Data"},"state":"owned","price":200000,"collapsed":false},{"name":"Glare FE","layout":"60%(HHKB)","plates":["ALU"],"plate":"ALU","memo":"","parts":{},"state":"planned","price":697000},{"name":"Jane v3 Murdered Out","layout":"80%(WKL)","plates":[],"plate":"","memo":"","parts":{},"state":"planned","price":null}],"inventory":{"keycap":["ePBT Origami","GMK 레뮤라","CRP R4","GMK Black Snail","GMK Classic Beige","GMK Nuclear Data","GMK Redacted"],"artisan":["Della(Cartoon)","Ruberehose(King of the Monsters)","Rudory(Nori)","Dalbok(Nori)","Wooly(Dellwats)","Wooly(Hawaii)"],"switch":["Tecsee Rubrehose Gray","HMX 히야신스v2u","Haimu Midnight","SWK 네온","MX2A 오렌지","MX2A 블라씀","HMX 치즈","JWK SemiSilent","BSUN RAW","Gaetron 오일킹","Sarokeys X Geon BCP","다신흑","사신흑","Haimu 크리스탈 블라씀","Keygeek X MZ Y3"]},"inventoryDetails":{"switch:HMX 치즈":{"memo":"","price":36000,"color":"#f3ff4d","quantity":100},"switch:Gaetron 오일킹":{"memo":"","price":64000,"color":"#000000","quantity":99},"switch:다신흑":{"memo":"","price":null,"color":"#000000","quantity":41},"switch:MX2A 오렌지":{"memo":"","price":31100,"color":"#ff7300","quantity":100},"switch:MX2A 블라씀":{"memo":"","price":31900,"color":"#ff1aab","quantity":110},"switch:Sarokeys X Geon BCP":{"memo":"","price":79900,"color":"#ffffff","quantity":101},"switch:Tecsee Rubrehose Gray":{"memo":"","price":25000,"color":"#8d7258","quantity":100},"switch:Haimu 크리스탈 블라씀":{"memo":"","price":null,"color":"#eaaed7","quantity":99},"switch:Keygeek X MZ Y3":{"memo":"","price":null,"color":"#a3aaa5","quantity":66},"switch:HMX 히야신스v2u":{"memo":"","price":26000,"color":"#c800ff","quantity":92},"switch:BSUN RAW":{"memo":"","price":53000,"color":"#f0f0f0","quantity":98},"switch:SWK 네온":{"memo":"","price":30000,"color":"#6cf492","quantity":66},"switch:JWK SemiSilent":{"memo":"","price":39900,"color":"#d6c3a4","quantity":79},"switch:Haimu Midnight":{"memo":"","price":28000,"color":"#47daff","quantity":79},"artisan:Ruberehose(King of the Monsters)":{"memo":"","price":84000,"color":"#00661a"},"artisan:Wooly(Dellwats)":{"memo":"","price":90000,"color":"#414144"},"artisan:Wooly(Hawaii)":{"memo":"","price":90000,"color":"#0a81ff"},"artisan:Della(Cartoon)":{"memo":"","price":120000,"color":"#000000"},"artisan:Rudory(Nori)":{"memo":"","price":90000,"color":"#ff8080"},"artisan:Dalbok(Nori)":{"memo":"","price":90000,"color":"#e3ff80"}}}
+{
+  "builds": [
+    {
+      "name": "Neo Ergo",
+      "layout": "어고",
+      "plates": [
+        "FR4"
+      ],
+      "plate": "FR4",
+      "memo": "",
+      "parts": {
+        "switch": "HMX 치즈",
+        "keycap": "GMK Classic Beige"
+      },
+      "state": "owned",
+      "price": 210000,
+      "collapsed": false
+    },
+    {
+      "name": "Tofu 65",
+      "layout": "65%",
+      "plates": [
+        "ALU"
+      ],
+      "plate": "ALU",
+      "memo": "",
+      "parts": {
+        "switch": "사신흑",
+        "keycap": "GMK Nuclear Data"
+      },
+      "state": "owned",
+      "price": 200000,
+      "collapsed": false
+    },
+    {
+      "name": "Glare FE",
+      "layout": "60%(HHKB)",
+      "plates": [
+        "ALU"
+      ],
+      "plate": "ALU",
+      "memo": "",
+      "parts": {},
+      "state": "planned",
+      "price": 697000
+    },
+    {
+      "name": "Jane v3 Murdered Out",
+      "layout": "80%(WKL)",
+      "plates": [],
+      "plate": "",
+      "memo": "",
+      "parts": {},
+      "state": "planned",
+      "price": null
+    }
+  ],
+  "inventory": {
+    "keycap": [
+      "ePBT Origami",
+      "GMK 레뮤라",
+      "CRP R4",
+      "GMK Black Snail",
+      "GMK Classic Beige",
+      "GMK Nuclear Data",
+      "GMK Redacted"
+    ],
+    "artisan": [
+      "Della(Cartoon)",
+      "Ruberehose(King of the Monsters)",
+      "Rudory(Nori)",
+      "Dalbok(Nori)",
+      "Wooly(Dellwats)",
+      "Wooly(Hawaii)"
+    ],
+    "switch": [
+      "Tecsee Rubrehose Gray",
+      "HMX 히야신스v2u",
+      "Haimu Midnight",
+      "SWK 네온",
+      "MX2A 오렌지",
+      "MX2A 블라씀",
+      "HMX 치즈",
+      "JWK SemiSilent",
+      "BSUN RAW",
+      "Gaetron 오일킹",
+      "Sarokeys X Geon BCP",
+      "다신흑",
+      "사신흑",
+      "Haimu 크리스탈 블라씀",
+      "Keygeek X MZ Y3"
+    ]
+  },
+  "inventoryDetails": {
+    "switch:HMX 치즈": {
+      "memo": "",
+      "price": 36000,
+      "color": "#f3ff4d",
+      "quantity": 100
+    },
+    "switch:Gaetron 오일킹": {
+      "memo": "",
+      "price": 64000,
+      "color": "#000000",
+      "quantity": 99
+    },
+    "switch:다신흑": {
+      "memo": "",
+      "price": null,
+      "color": "#000000",
+      "quantity": 41
+    },
+    "switch:MX2A 오렌지": {
+      "memo": "",
+      "price": 31100,
+      "color": "#ff7300",
+      "quantity": 100
+    },
+    "switch:MX2A 블라씀": {
+      "memo": "",
+      "price": 31900,
+      "color": "#ff1aab",
+      "quantity": 110
+    },
+    "switch:Sarokeys X Geon BCP": {
+      "memo": "",
+      "price": 79900,
+      "color": "#ffffff",
+      "quantity": 101
+    },
+    "switch:Tecsee Rubrehose Gray": {
+      "memo": "",
+      "price": 25000,
+      "color": "#8d7258",
+      "quantity": 100
+    },
+    "switch:Haimu 크리스탈 블라씀": {
+      "memo": "",
+      "price": null,
+      "color": "#eaaed7",
+      "quantity": 99
+    },
+    "switch:Keygeek X MZ Y3": {
+      "memo": "",
+      "price": null,
+      "color": "#a3aaa5",
+      "quantity": 66
+    },
+    "switch:HMX 히야신스v2u": {
+      "memo": "",
+      "price": 26000,
+      "color": "#c800ff",
+      "quantity": 92
+    },
+    "switch:BSUN RAW": {
+      "memo": "",
+      "price": 53000,
+      "color": "#f0f0f0",
+      "quantity": 98
+    },
+    "switch:SWK 네온": {
+      "memo": "",
+      "price": 30000,
+      "color": "#6cf492",
+      "quantity": 66
+    },
+    "switch:JWK SemiSilent": {
+      "memo": "",
+      "price": 39900,
+      "color": "#d6c3a4",
+      "quantity": 79
+    },
+    "switch:Haimu Midnight": {
+      "memo": "",
+      "price": 28000,
+      "color": "#47daff",
+      "quantity": 79
+    },
+    "artisan:Ruberehose(King of the Monsters)": {
+      "memo": "",
+      "price": 84000,
+      "color": "#00661a"
+    },
+    "artisan:Wooly(Dellwats)": {
+      "memo": "",
+      "price": 90000,
+      "color": "#414144"
+    },
+    "artisan:Wooly(Hawaii)": {
+      "memo": "",
+      "price": 90000,
+      "color": "#0a81ff"
+    },
+    "artisan:Della(Cartoon)": {
+      "memo": "",
+      "price": 120000,
+      "color": "#000000"
+    },
+    "artisan:Rudory(Nori)": {
+      "memo": "",
+      "price": 90000,
+      "color": "#ff8080"
+    },
+    "artisan:Dalbok(Nori)": {
+      "memo": "",
+      "price": 90000,
+      "color": "#e3ff80"
+    }
+  }
+}
