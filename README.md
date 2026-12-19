@@ -4,4 +4,4 @@ Personal mechanical keyboard collection tracker.
 
 Live: https://hongsi-brother.github.io/keyboard-collection/
 
-Title icon removed.
+Click keyboard title row to expand/collapse.
