@@ -4,4 +4,4 @@ Personal mechanical keyboard collection tracker.
 
 Live: https://hongsi-brother.github.io/keyboard-collection/
 
-Plate drag reorder and save button added.
+Data is stored in data.json and synced via GitHub.
