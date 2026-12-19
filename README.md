@@ -2,6 +2,6 @@
 
 Personal mechanical keyboard collection tracker.
 
-Live: https://hongsi-brother.github.io/keyboard-collection/
+Live site: https://hongsi-brother.github.io/keyboard-collection/
 
-Inventory table: price column + clickable sort headers.
+Features: inventory price column, clickable column sort (persisted).
