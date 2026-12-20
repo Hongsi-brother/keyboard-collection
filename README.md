@@ -4,4 +4,4 @@ Personal mechanical keyboard collection tracker.
 
 Live: https://hongsi-brother.github.io/keyboard-collection/
 
-Mobile table wrapping fixed.
+Status badge and price moved below keyboard name.
