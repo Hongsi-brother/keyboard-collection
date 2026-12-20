@@ -78,7 +78,7 @@
       "Haimu Midnight",
       "SWK 네온",
       "MX2A 오렌지",
-      "MX2A 블라씀",
+      "MX2A 블라썸",
       "HMX 치즈",
       "JWK SemiSilent",
       "BSUN RAW",
@@ -114,12 +114,6 @@
       "price": 31100,
       "color": "#ff7300",
       "quantity": 100
-    },
-    "switch:MX2A 블라씀": {
-      "memo": "",
-      "price": 31900,
-      "color": "#ff1aab",
-      "quantity": 110
     },
     "switch:Sarokeys X Geon BCP": {
       "memo": "",
@@ -240,6 +234,12 @@
       "price": null,
       "color": "#000000",
       "quantity": 60
+    },
+    "switch:MX2A 블라썸": {
+      "memo": "",
+      "price": 31900,
+      "color": "#ff1aab",
+      "quantity": 110
     }
   }
 }
