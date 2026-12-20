@@ -4,4 +4,4 @@ Personal mechanical keyboard collection tracker.
 
 Live: https://hongsi-brother.github.io/keyboard-collection/
 
-Price hide is now per-category (keyboard, keycap, artisan, switch).
+Fixed price hide to preserve row background shading.
