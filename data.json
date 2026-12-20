@@ -57,13 +57,12 @@
   ],
   "inventory": {
     "keycap": [
-      "ePBT Origami",
-      "GMK 레뮤라",
-      "CRP R4",
-      "GMK Black Snail",
-      "GMK Classic Beige",
       "GMK Nuclear Data",
-      "GMK Redacted"
+      "GMK Muted Retro",
+      "GMK Classic Beige",
+      "GMK Black Snail",
+      "ePBT Origami",
+      "CRP R4"
     ],
     "artisan": [
       "Della(Cartoon)",
@@ -205,6 +204,42 @@
       "memo": "",
       "price": 90000,
       "color": "#e3ff80"
+    },
+    "keycap:GMK Muted Retro": {
+      "memo": "",
+      "price": null,
+      "color": "#ebb5f2"
+    },
+    "keycap:GMK Black Snail": {
+      "memo": "",
+      "price": null,
+      "color": "#000000"
+    },
+    "keycap:GMK Classic Beige": {
+      "memo": "",
+      "price": null,
+      "color": "#d5b46c"
+    },
+    "keycap:GMK Nuclear Data": {
+      "memo": "",
+      "price": null,
+      "color": "#008024"
+    },
+    "keycap:ePBT Origami": {
+      "memo": "",
+      "price": null,
+      "color": "#ffffff"
+    },
+    "keycap:CRP R4": {
+      "memo": "",
+      "price": null,
+      "color": "#b0b0b0"
+    },
+    "switch:사신흑": {
+      "memo": "",
+      "price": null,
+      "color": "#000000",
+      "quantity": 60
     }
   }
 }
