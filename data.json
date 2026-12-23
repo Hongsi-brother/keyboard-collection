@@ -73,20 +73,21 @@
       "Wooly(Hawaii)"
     ],
     "switch": [
-      "Tecsee Rubrehose Gray",
-      "HMX 히야신스v2u",
-      "Haimu Midnight",
-      "SWK 네온",
-      "MX2A 오렌지",
-      "MX2A 블라썸",
-      "HMX 치즈",
-      "JWK SemiSilent",
-      "BSUN RAW",
-      "Gaetron 오일킹",
       "Sarokeys X Geon BCP",
+      "Gaetron 오일킹",
+      "BSUN RAW",
+      "JWK SemiSilent",
+      "HMX 치즈",
+      "MX2A 블라썸",
+      "MX2A 오렌지",
+      "Keygeek 피치치즈케잌",
+      "SWK 네온",
+      "Haimu Midnight",
+      "HMX 히야신스v2u",
+      "Tecsee Rubrehose Gray",
       "다신흑",
       "사신흑",
-      "Haimu 크리스탈 블라씀",
+      "Haimu 크리스탈 블라썸",
       "Keygeek X MZ Y3"
     ]
   },
@@ -126,12 +127,6 @@
       "price": 25000,
       "color": "#8d7258",
       "quantity": 100
-    },
-    "switch:Haimu 크리스탈 블라씀": {
-      "memo": "",
-      "price": null,
-      "color": "#eaaed7",
-      "quantity": 99
     },
     "switch:Keygeek X MZ Y3": {
       "memo": "",
@@ -240,6 +235,18 @@
       "price": 31900,
       "color": "#ff1aab",
       "quantity": 110
+    },
+    "switch:Haimu 크리스탈 블라썸": {
+      "memo": "",
+      "price": null,
+      "color": "#eaaed7",
+      "quantity": 99
+    },
+    "switch:Keygeek 피치치즈케잌": {
+      "memo": "",
+      "price": 30500,
+      "color": "#fffe64",
+      "quantity": 100
     }
   }
 }
